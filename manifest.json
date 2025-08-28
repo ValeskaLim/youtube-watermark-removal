@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Watermark Removal",
+  "version": "1.0",
+  "description": "A Chrome extension to remove the YouTube logo/watermark from videos.",
+  "manifest_version": 3,
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
